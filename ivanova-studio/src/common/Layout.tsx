@@ -1,10 +1,9 @@
-import { Link, Outlet } from 'react-router-dom';
+import { Outlet } from 'react-router-dom';
+import Nav from './components/Nav/Nav';
 
 const Layout = () => (
   <div>
-    <nav>
-      <Link to="/">Home</Link> | <Link to="/about">About</Link>
-    </nav>
+    <Nav />
     <main>
       <Outlet />
     </main>
