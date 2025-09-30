@@ -1,9 +1,14 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import Login from './pages/Login';
-import ProtectedRoute from './common/ProtectedRoute';
-import Layout from './common/Layout';
-import DashboardPage from './pages/DashboardPage';
-import HistoryPage from './pages/HistoryPage';
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+  Navigate,
+} from "react-router-dom";
+import Login from "./pages/login/Login";
+import ProtectedRoute from "./layouts/ProtectedRoute";
+import Layout from "./layouts/Layout";
+import DashboardPage from "./pages/dashboard/DashboardPage";
+import HistoryPage from "./pages/history/HistoryPage";
 
 function App() {
   return (
@@ -18,8 +23,8 @@ function App() {
             </ProtectedRoute>
           }
         >
-          <Route index path="/" element={<DashboardPage />} />
-          <Route  path="dashboard" element={<DashboardPage />} />
+          <Route index element={<Navigate to="/dashboard" replace />} />
+          <Route path="dashboard" element={<DashboardPage />} />
           <Route path="history" element={<HistoryPage />} />
         </Route>
       </Routes>
