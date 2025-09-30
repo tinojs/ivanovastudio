@@ -1,0 +1,12 @@
+.calendarWrapper {
+  width: 300px;
+}
+.calendarStyle {
+  background-color: red;
+}
+
+@media (max-width: 640px) {
+  .calendarWrapper {
+    width: 100%;
+  }
+}
