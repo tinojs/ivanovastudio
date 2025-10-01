@@ -12,28 +12,28 @@ export const LoginFeature = ({
   handleCredentialsChange,
 }: LoginFeatureProps) => {
   return (
-    <div className={classes.mainLoginWrapper}>
-      <form onSubmit={handleSubmit}>
-        <h2>Login</h2>
-        <Input
-          label="Username"
-          name="username"
-          value={credentials.username}
-          onChange={handleCredentialsChange}
-          error={credentials.username ? "" : "Username is required"}
-        ></Input>
-        <Input
-          label="Password"
-          name="password"
-          required
-          value={credentials.password}
-          type="password"
-          onChange={handleCredentialsChange}
-          error={credentials.password ? "" : "Password is required"}
-        ></Input>
+    <form className={classes.mainLoginWrapper} onSubmit={handleSubmit}>
+      {/* <h2>Ivanova's Studio</h2> */}
+      <Input
+        label="Username"
+        name="username"
+        value={credentials.username}
+        onChange={handleCredentialsChange}
+        error={credentials.username ? "" : "Username is required"}
+      ></Input>
+      <Input
+        label="Password"
+        name="password"
+        required
+        value={credentials.password}
+        type="password"
+        onChange={handleCredentialsChange}
+        error={credentials.password ? "" : "Password is required"}
+      ></Input>
 
-        <button type="submit">Login</button>
-      </form>
-    </div>
+      <button className={classes.loginBtn} type="submit">
+        Login
+      </button>
+    </form>
   );
 };

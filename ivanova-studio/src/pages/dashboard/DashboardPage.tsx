@@ -4,7 +4,7 @@ import AppointmentList from "../../components/AppointmentList/AppointmentList.ts
 
 const DashboardPage = () => {
   return (
-    <MainPage title="Today's Work">
+    <MainPage>
       <AppointmentList />
     </MainPage>
   );

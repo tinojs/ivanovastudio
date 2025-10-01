@@ -1,2 +1,16 @@
 .mainLoginWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 60%;
+  margin: auto;
+  justify-content: center;
+  align-items: center;
+  height: 100dvh;
+  padding: 0px 20px;
+}
+
+.loginBtn {
+  width: 100%;
+  height: 40px;
 }

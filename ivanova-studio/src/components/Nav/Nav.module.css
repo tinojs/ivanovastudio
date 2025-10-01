@@ -1,8 +1,13 @@
 .mainNavWrapper {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
   height: 40px;
+  background-color: #dedede;
 }
 
 .navButtonsWrapper {
@@ -37,10 +42,12 @@
 }
 .addButton {
   position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   aspect-ratio: 1/1;
   top: -70%;
   width: 85%;
   border-radius: 50%;
-  border: 0;
-  background-color: aqua;
+  border: 1px solid #dedede;
 }

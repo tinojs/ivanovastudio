@@ -1,3 +1,5 @@
 .mainContent {
-  height: calc(100vh - 40px);
+  height: calc(100dvh - 41px);
+  overflow: auto;
+  padding: 0px 10px 0px 9px;
 }

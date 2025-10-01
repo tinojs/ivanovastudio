@@ -1,5 +1,6 @@
 import React from "react";
 import type { InputHTMLAttributes } from "react";
+import classes from "./Input.module.css";
 
 export interface CommonInputProps
   extends Omit<InputHTMLAttributes<HTMLInputElement>, "onChange"> {
@@ -30,15 +31,10 @@ const Input = ({
   };
 
   return (
-    <div className={`common-input bg-red-500 ${className}`}>
+    <div className={className || classes.inputWrapper}>
       {label && <label>{label}</label>}
-      <input
-        {...props}
-        onChange={handleChange}
-        value={localValue || ""}
-        className="input-element"
-      />
-      {error && <span className="input-error">{error}</span>}
+      <input {...props} onChange={handleChange} value={localValue || ""} />
+      {error && <span>{error}</span>}
     </div>
   );
 };
