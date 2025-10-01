@@ -1,20 +1,12 @@
-import classes from "./DashboardPage.module.css";
-import Scheduler from "../../components/Scheduler/Scheduler";
-const DashboardPage = () => {
-  const addNewAppointment = () => {
-    console.log("Adding new appointment");
-  };
+import MainPage from "../MainPage.tsx";
 
+import AppointmentList from "../../components/AppointmentList/AppointmentList.tsx";
+
+const DashboardPage = () => {
   return (
-    <div>
-      <div className={classes.header}>
-        <h1>All apointments for today</h1>
-        <button onClick={addNewAppointment}>+ New appointment</button>
-      </div>
-      <div>
-        <Scheduler />
-      </div>
-    </div>
+    <MainPage title="Today's Work">
+      <AppointmentList />
+    </MainPage>
   );
 };
 export default DashboardPage;

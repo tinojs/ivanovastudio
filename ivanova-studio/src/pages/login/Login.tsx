@@ -12,7 +12,7 @@ const Login = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     sessionStorage.setItem("auth_token", "true");
-    navigate("/dashboard");
+    navigate("/today-appointments");
   };
   const handleCredentialsChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const name = e.target.name;

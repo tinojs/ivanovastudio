@@ -1,0 +1,11 @@
+.hOneStyle {
+  width: 100%;
+  text-align: center;
+  font-weight: 400;
+}
+.wholePageWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
