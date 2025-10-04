@@ -1,4 +1,4 @@
-import { ProfileIcon } from "../../assets/icons";
+import { PhoneIcon, ProfileIcon } from "../../assets/icons";
 import classes from "./Appointment.module.css";
 
 interface AppointmentProps {
@@ -23,6 +23,9 @@ const Appointment = ({ data }: AppointmentProps) => {
         <p>{data.client}</p>
         <p>{data.time}</p>
       </div>
+      <button className={classes.callBtn}>
+        <PhoneIcon color="green" />
+      </button>
     </div>
   );
 };

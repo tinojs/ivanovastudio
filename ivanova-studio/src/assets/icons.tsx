@@ -3,6 +3,7 @@ import {
   LucideCirclePlus,
   LucideLogIn,
   LucideLogOut,
+  LucidePhone,
   LucideUser,
 } from "lucide-react";
 
@@ -29,4 +30,8 @@ export const AddIcon = ({ color, size = 16 }: IconProps) => {
 
 export const ProfileIcon = ({ color, size = 16 }: IconProps) => {
   return <LucideUser size={size} color={color} />;
+};
+
+export const PhoneIcon = ({ color, size = 16 }: IconProps) => {
+  return <LucidePhone size={size} color={color} />;
 };
